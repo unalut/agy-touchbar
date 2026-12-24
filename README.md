@@ -12,19 +12,6 @@
     <img src="https://img.shields.io/badge/License-GPLv3-blue?style=flat-square" alt="GPLv3 License" />
   </p>
 
-  <p>
-    If <strong>AGY TouchBar</strong> saves you time or keeps your workflow effortless on a Touch Bar Mac, consider supporting its development and maintenance:
-  </p>
-
-  <p>
-    <a href="https://github.com/sponsors/unalut" aria-label="Sponsor @unalut on GitHub Sponsors">
-      <img src="https://img.shields.io/badge/Sponsor%20%40unalut-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor @unalut on GitHub Sponsors" />
-    </a>
-  </p>
-
-  <p>
-    <sub>You can also support the project by starring the repository, reporting bugs, or opening pull requests! Thanks in advance :)</sub>
-  </p>
 </div>
 
 ---
@@ -34,7 +21,6 @@
 <p align="center">
   <img src="assets/touchbar.png" alt="AGY TouchBar live on macOS Touch Bar with Control Strip" width="100%" />
   <br />
-  <em>Live capture from a MacBook Pro (M1, 2020) via <code>screencapture -b</code></em>
 </p>
 
 From left to right:
