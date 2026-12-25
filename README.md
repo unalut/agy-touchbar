@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero-macbook.jpg" alt="AGY TouchBar on a MacBook Pro keyboard showing live Gemini quotas and workspace controls" width="100%" />
+</p>
+
 <div align="center">
   <h1>AGY TouchBar</h1>
   <p>
